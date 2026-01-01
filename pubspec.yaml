@@ -1,0 +1,29 @@
+name: facebook_clone
+version: 1.0.0+1
+description: A Facebook clone application built with Flutter.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  # Removed font_awesome_flutter to avoid font manifest conflicts; using Material icons instead
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/App Rounded Logo.png
+    - assets/images/facebook_logo.png
+    - assets/images/Ellipse 2.png
+    - assets/images/Ellipse 6.png
+    - assets/images/Rectangle 7.png
+    - assets/images/Rectangle 8.png
+    - assets/images/Rectangle 10.png
+    - assets/images/wallpaperflare.com_wallpaper.png
